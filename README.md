@@ -51,24 +51,14 @@ Como o projeto utiliza a função `alert()`, a forma mais fácil de testá-lo é
 2. Adicione a estrutura básica do HTML e linke o seu script:
 ```html
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="PT-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Filtro de Alunos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de reprova</title>
 </head>
 <body>
-    <h1>Abra a página para ver os alertas!</h1>
-    <script src="seu-codigo.js"></script>
+    
+    <script src="./script.js"></script>
 </body>
 </html>
-Abra o arquivo index.html no seu navegador.
-
-🗂️ Estrutura dos Dados
-Cada objeto de aluno dentro da lista segue o seguinte padrão:
-
-JavaScript
-{
-  name: "Nome do Aluno",
-  idade: "15", // Armazenado como String
-  disciplinaPreferida: "Matemática"
-}
