@@ -1,77 +1,74 @@
-aixo, criei o array com os 5 objetos contendo as propriedades solicitadas e, logo em seguida, adicionei os comandos para acessar as informações que você pediu.
+Markdown
+# 🎓 Cadastro e Filtro de Alunos
 
-💻 Código da Atividade
+> Um script interativo em JavaScript desenvolvido para gerenciar uma lista de estudantes, exibir dados individuais e realizar filtragens dinâmicas por idade e disciplina preferida.
+
+---
+
+## 📑 Índice
+
+- [Sobre o Projeto](#-sobre-o-projeto)
+- [Funcionalidades](#-funcionalidades)
+- [Tecnologias Utilizadas](#-tecnologias-utilizadas)
+- [Como Executar](#-como-executar)
+- [Estrutura dos Dados](#-estrutura-dos-dados)
+
+---
+
+## 📖 Sobre o Projeto
+
+Este projeto foi desenvolvido como uma atividade prática de JavaScript para consolidar conceitos essenciais de programação web. O script cria uma base de dados simulada com objetos de alunos e utiliza métodos nativos do JavaScript para manipular e extrair informações úteis, exibindo os resultados diretamente no navegador.
+
+---
+
+## ✨ Funcionalidades
+
+- [x] **Estrutura de Dados:** Criação de um array contendo múltiplos objetos (alunos).
+- [x] **Acesso Direto:** Exibição sequencial das propriedades de cada aluno (`name`, `idade`, `disciplinaPreferida`).
+- [x] **Filtros por Idade:** Separação automática de alunos com 15 e 16 anos utilizando o método `.filter()`.
+- [x] **Filtros por Disciplina:** Agrupamento de alunos com base nas preferências por Matemática, Português e Ciências.
+- [x] **Exibição Formatada:** Uso de `JSON.stringify()` para renderizar as listas filtradas de forma organizada nos alertas.
+
+---
+
+## 💻 Tecnologias Utilizadas
+
+* **JavaScript (ES6+):** Linguagem principal utilizada para toda a lógica de dados, filtros e interatividade.
+
+---
+
+## 🚀 Como Executar
+
+Como o projeto utiliza a função `alert()`, a forma mais fácil de testá-lo é através do navegador.
+
+### Opção 1: Pelo Console do Navegador
+1. Abra qualquer página web no seu navegador (ex: Google Chrome).
+2. Pressione `F12` (ou clique com o botão direito e vá em **Inspecionar**) e abra a aba **Console**.
+3. Copie o código do arquivo javascript, cole no console e pressione `Enter`.
+
+### Opção 2: Integrando ao HTML
+1. Crie um arquivo chamado `index.html`.
+2. Adicione a estrutura básica do HTML e linke o seu script:
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Filtro de Alunos</title>
+</head>
+<body>
+    <h1>Abra a página para ver os alertas!</h1>
+    <script src="seu-codigo.js"></script>
+</body>
+</html>
+Abra o arquivo index.html no seu navegador.
+
+🗂️ Estrutura dos Dados
+Cada objeto de aluno dentro da lista segue o seguinte padrão:
+
 JavaScript
-// 1. Criando o array 'alunos' com 5 objetos
-''
-const lista = [
-    {name: "miguel", idade: "16", disciplinaPreferida: "matematica"}, 
-    {name: "pedro", idade: "15", disciplinaPreferida: "portugues"},
-    {name: "davi", idade: "16", disciplinaPreferida: "portugues"},
-    {name: "rafael", idade: "15", disciplinaPreferida: "matematica"},
-    {name: "lucas", idade: "15", disciplinaPreferida: "ciencias"},
-    {name: "dezel", idade: "16", disciplinaPreferida: "ciencias"},
-]
-
-alert(lista[0].name)
-alert(lista[0].idade)
-alert(lista[0].disciplinaPreferida)
-alert(lista[1].name)
-alert(lista[1].idade)
-alert(lista[1].disciplinaPreferida)
-alert(lista[2].name)
-alert(lista[2].idade)
-alert(lista[2].disciplinaPreferida)
-alert(lista[3].name)
-alert(lista[3].idade)
-alert(lista[3].disciplinaPreferida)
-alert(lista[4].name)
-alert(lista[4].idade)
-alert(lista[4].disciplinaPreferida)
-alert(lista[5].name)
-alert(lista[5].idade)
-alert(lista[5].disciplinaPreferida)
-
-
-const lista16idade = lista.filter(aluno => aluno.idade === "16")
-const lista15idade = lista.filter(aluno => aluno.idade === "15")
-
-const listaPortugues = lista.filter(aluno => aluno.disciplinaPreferida === "portugues")
-const listaCiencias = lista.filter(aluno => aluno.disciplinaPreferida === "ciencias")
-const listaMatematica = lista.filter(aluno => aluno.disciplinaPreferida === "matematica")
-
-alert("Alunos com 16 anos:\n\n" + JSON.stringify(lista16idade, null, 2))
-
-alert("Alunos com 15 anos:\n\n" + JSON.stringify(lista15idade, null, 2))
-
-alert("Preferem Português:\n\n" + JSON.stringify(listaPortugues, null, 2))
-
-alert("Preferem Ciências:\n\n" + JSON.stringify(listaCiencias, null, 2))
-
-alert("Preferem Matemática:\n\n" + JSON.stringify(listaMatematica, null, 2))
-''
-
-// 2. Acessando o nome do primeiro aluno
-// Lembre-se: em programação, a contagem dos índices começa no zero (0).
-const nomePrimeiro = alunos[0].nome;
-console.log("Nome do primeiro aluno:", nomePrimeiro); 
-// Resultado: Ana
-
-// 3. Acessando a disciplinaPreferida do último aluno
-// O último aluno está no índice 4 (pois temos 5 itens: 0, 1, 2, 3, 4).
-const disciplinaUltimo = alunos[4].disciplinaPreferida;
-console.log("Disciplina preferida do último aluno:", disciplinaUltimo); 
-// Resultado: Artes
-
-/* 💡 DICA EXTRA: 
-Se você não souber o tamanho exato do array e quiser pegar sempre o último, 
-pode usar: alunos[alunos.length - 1].disciplinaPreferida 
-*/
-📚 Entendendo o que foi feito:
-[ ] Colchetes: Usados para criar e delimitar o Array (a lista).
-
-{ } Chaves: Usadas para criar os Objetos dentro da lista.
-
-Índices: Para acessar um item na lista, usamos a posição dele. O primeiro item é sempre o [0], o segundo é o [1], e assim por diante.
-
-Notação de ponto (.): Depois de selecionar o objeto na lista (ex: alunos[0]), usamos o ponto para acessar a propriedade específica dele (ex: .nome).
+{
+  name: "Nome do Aluno",
+  idade: "15", // Armazenado como String
+  disciplinaPreferida: "Matemática"
+}
