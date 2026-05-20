@@ -62,3 +62,5 @@ Como o projeto utiliza a função `alert()`, a forma mais fácil de testá-lo é
     <script src="./script.js"></script>
 </body>
 </html>
+````
+<img width="1000" height="750" alt="SpongebobSquarepantsToDoListGIF" src="https://github.com/user-attachments/assets/93c78b6a-7d95-4c11-a532-8dc8f33b284e" />
